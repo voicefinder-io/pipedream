@@ -1,0 +1,18 @@
+{
+  "name": "@pipedream/voicefinder",
+  "version": "0.1.0",
+  "description": "Pipedream Voicefinder Components",
+  "main": "voicefinder.app.mjs",
+  "keywords": [
+    "pipedream",
+    "voicefinder"
+  ],
+  "homepage": "https://pipedream.com/apps/voicefinder",
+  "author": "Pipedream <support@pipedream.com> (https://pipedream.com/)",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@pipedream/platform": "^3.2.5"
+  }
+}
